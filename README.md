@@ -8,6 +8,9 @@ A chaotic little creature-raising game. You adopted Biscuit. It has needs, opini
 Open `index.html` in any modern browser. No build step, dependencies, account, server, or API key required.
 
 ## Gameplay
+- A furry 3D Biscuit who eats, hops, sulks, opens presents and turns his back on you
+- How you raise him changes his body: a crown if spoiled, glasses if disciplined, a bow if clingy, horns if neglected
+- Let chaos climb and the flat suffers with him
 - Manage six needs: hunger, boredom, loneliness, energy, chaos, and ego.
 - Choose to feed, play, cuddle, set boundaries, walk away, or give gifts.
 - Every action advances in-game time and affects multiple needs.
@@ -24,6 +27,6 @@ Tap or click the action cards. Works on phones and desktop.
 Your save stays in this browser on this device. Clearing site data or switching browsers/devices starts a new game.
 
 ## Tech
-Single-file HTML/CSS/JavaScript. No frameworks, backend, analytics, or paid APIs.
+Plain HTML/CSS/JavaScript with [three.js](https://threejs.org) r149 (MIT). No backend, analytics, or paid APIs.
 
 **BAD IDEAS PET CLUB.** Raise responsibly. Or don't. Biscuit is already disappointed.
