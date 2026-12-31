@@ -1,5 +1,7 @@
 # RAISE YOUR PROBLEM.
 
+> **[▶ PLAY IT NOW](https://keth14.github.io/raise-your-problem/)**
+
 A chaotic little creature-raising game. You adopted Biscuit. It has needs, opinions, and absolutely no intention of becoming a better person.
 
 ## Play
